@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#0B0B12;--card:#141420;--text:#F8FAFC;--line:#ffffff1a;color-scheme:dark}
+:root[data-theme=light]{--bg:#F6F5FB;--card:#fff;--text:#161524;--line:#1615241f;color-scheme:light}
+body{background:var(--bg);color:var(--text);font-family:'Inter Variable',system-ui,sans-serif;overflow-x:hidden}
+@layer components{
+.card{@apply rounded-2xl border p-4 sm:p-5;background:var(--card);border-color:var(--line)}
+.btn{@apply inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-xl border px-4 text-sm font-medium transition hover:border-violet-500 disabled:opacity-40;border-color:var(--line)}
+.primary{@apply border-transparent bg-violet-700 text-white hover:bg-violet-600}
+.field{@apply min-h-11 w-full min-w-0 rounded-xl border bg-transparent px-3;border-color:var(--line)}
+}
+:focus-visible{outline:2px solid #8B5CF6;outline-offset:2px}
+option{background:var(--card)}
